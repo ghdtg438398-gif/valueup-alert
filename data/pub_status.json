@@ -107,6 +107,14 @@
    "impl_date": "2026-03-26",
    "impl_by": "백종석"
   },
+  "272550": {
+   "plan": true,
+   "impl": false,
+   "by": "홍소현",
+   "at": "2026-12-02 09:19:56",
+   "plan_date": "2026-11-03",
+   "plan_by": "오정하"
+  },
   "317530": {
    "plan": false,
    "impl": false,
