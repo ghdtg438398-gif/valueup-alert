@@ -300,6 +300,14 @@
    "reject_reason": "전담팀 부재로 미팅 거부",
    "reject_date": "2026-12-14",
    "reject_by": "백종석"
+  },
+  "001080": {
+   "plan": true,
+   "impl": false,
+   "by": "홍소현",
+   "at": "2026-12-15 17:18:21",
+   "plan_date": "2026-12-16",
+   "plan_by": "이원재"
   }
  },
  "assign": {
